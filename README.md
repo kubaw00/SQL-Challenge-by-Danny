@@ -12,7 +12,7 @@ My solutions to all 8 case studies from the
 
 | # | Case study | Status | Key techniques |
 |---|------------|--------|----------------|
-| 1 | [Danny's Diner](./case-study-01-dannys-diner/) 
+| 1 | [Danny's Diner](./case-study-01-dannys-diner/) | ✅ Done | Joins, `ROW_NUMBER()`, `CASE WHEN`
 | 2 | [Pizza Runner](./case-study-02-pizza-runner/) 
 | 3 | [Foodie-Fi](./case-study-03-foodie-fi/) 
 | 4 | [Data Bank](./case-study-04-data-bank/) 
